@@ -22,7 +22,7 @@
     "immutable": "~3.7.5",
     "json-file-plus": "^3.2.0",
     "marked": "^0.3.5",
-    "parse": "1.6.14",
+    "parse": "6.1.1",
     "prismjs": "~1.2.0",
     "react": "^0.14.0",
     "react-dnd": "~2.0.2",
